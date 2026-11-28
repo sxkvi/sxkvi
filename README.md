@@ -3,14 +3,14 @@
 <img src="assets/banner.svg" width="100%" alt="Simon Vieira, CEO @ Klavo, agence web à Paris" />
 
 <a href="https://klavo.fr"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Bricolage+Grotesque&weight=700&size=24&duration=3000&pause=1000&color=FFD23F&center=true&vCenter=true&width=520&lines=Sites+internet+livr%C3%A9s+en+7+jours;Score+Google+95%2B;Des+sites+qui+ram%C3%A8nent+des+clients" />
-  <img src="https://readme-typing-svg.demolab.com?font=Bricolage+Grotesque&weight=700&size=24&duration=3000&pause=1000&color=A87400&center=true&vCenter=true&width=520&lines=Sites+internet+livr%C3%A9s+en+7+jours;Score+Google+95%2B;Des+sites+qui+ram%C3%A8nent+des+clients" alt="Sites internet livrés en 7 jours · Score Google 95+ · Des sites qui ramènent des clients" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=24&duration=3000&pause=1000&color=6B80FF&center=true&vCenter=true&width=520&lines=Sites+internet+livr%C3%A9s+en+7+jours;Score+Google+95%2B;Des+sites+qui+ram%C3%A8nent+des+clients" />
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=24&duration=3000&pause=1000&color=2440FF&center=true&vCenter=true&width=520&lines=Sites+internet+livr%C3%A9s+en+7+jours;Score+Google+95%2B;Des+sites+qui+ram%C3%A8nent+des+clients" alt="Sites internet livrés en 7 jours · Score Google 95+ · Des sites qui ramènent des clients" />
 </picture></a>
 
-<a href="https://klavo.fr"><img src="https://img.shields.io/badge/klavo.fr-FFD23F?style=flat&logo=googlechrome&logoColor=412715" alt="klavo.fr" /></a>
-<a href="https://klavo.fr/realisations"><img src="https://img.shields.io/badge/R%C3%A9alisations-FFE07A?style=flat&logo=googlechrome&logoColor=412715" alt="Réalisations" /></a>
-<a href="mailto:contact@klavo.fr"><img src="https://img.shields.io/badge/contact%40klavo.fr-412715?style=flat&logo=gmail&logoColor=white" alt="contact@klavo.fr" /></a>
-<img src="https://komarev.com/ghpvc/?username=sxkvi&base=1112&label=visites&color=A87400&style=flat" alt="Visites du profil" />
+<a href="https://klavo.fr"><img src="https://img.shields.io/badge/klavo.fr-2440FF?style=flat&logo=googlechrome&logoColor=white" alt="klavo.fr" /></a>
+<a href="https://klavo.fr/realisations"><img src="https://img.shields.io/badge/R%C3%A9alisations-19191B?style=flat&logo=googlechrome&logoColor=white" alt="Réalisations" /></a>
+<a href="mailto:contact@klavo.fr"><img src="https://img.shields.io/badge/contact%40klavo.fr-19191B?style=flat&logo=gmail&logoColor=white" alt="contact@klavo.fr" /></a>
+<img src="https://komarev.com/ghpvc/?username=sxkvi&base=1112&label=visites&color=2440FF&style=flat" alt="Visites du profil" />
 
 </div>
 

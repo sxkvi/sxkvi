@@ -8,11 +8,11 @@ from datetime import date
 MOIS = ["janv.", "févr.", "mars", "avr.", "mai", "juin", "juil.", "août", "sept.", "oct.", "nov.", "déc."]
 LEVEL_KEYS = ["NONE", "FIRST_QUARTILE", "SECOND_QUARTILE", "THIRD_QUARTILE", "FOURTH_QUARTILE"]
 THEMES = {
-    # num = gros chiffre, mark = surligneur, label = petits textes
-    "light": dict(bg="#FFF8E1", border="#F2DFA0", ink="#2B1A0C", num="#2B1A0C", mark="#FFD23F", accent="#6B5200",
-                  label="#6B5200", levels=["#F3EBD3", "#FFE9A3", "#FFD95C", "#F6BE12", "#C88D00"]),
-    "dark": dict(bg="#161B22", border="#30363D", ink="#FFF3C4", num="#FFD23F", mark="#3D300A", accent="#FFD23F",
-                 label="#B8A77A", levels=["#2A2F37", "#4D3D0B", "#8C6A08", "#D4A20B", "#FFD23F"]),
+    # couleurs de klavo.fr : fond #0E0E0F, bleu #2440FF (texte #6B80FF)
+    "light": dict(bg="#F5F5F7", border="#E3E3E8", ink="#0E0E0F", num="#0E0E0F", mark="#DDE2FF", accent="#2440FF",
+                  label="#6E6E73", levels=["#E8E8ED", "#C7CFFF", "#8A9BFF", "#4D66FF", "#2440FF"]),
+    "dark": dict(bg="#0E0E0F", border="#26262A", ink="#F5F5F5", num="#6B80FF", mark="#16205C", accent="#6B80FF",
+                 label="#8E8E93", levels=["#1B1B1D", "#172058", "#1C2EA8", "#2440FF", "#8A9BFF"]),
 }
 FONT = "-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif"
 
