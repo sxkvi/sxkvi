@@ -390,7 +390,8 @@
 <rect x="816" y="196" width="12" height="12" rx="2.5" fill="#4D66FF"><title>16 le 29 nov. 2026</title></rect>
 <rect x="816" y="211" width="12" height="12" rx="2.5" fill="#4D66FF"><title>15 le 30 nov. 2026</title></rect>
 <rect x="816" y="226" width="12" height="12" rx="2.5" fill="#8A9BFF"><title>10 le 1 déc. 2026</title></rect>
-<text x="36" y="335" font-size="11" fill="#6E6E73">Mis à jour le 1 déc. 2026</text>
+<rect x="816" y="241" width="12" height="12" rx="2.5" fill="#E8E8ED"><title>0 le 2 déc. 2026</title></rect>
+<text x="36" y="335" font-size="11" fill="#6E6E73">Mis à jour le 2 déc. 2026</text>
 <text x="715" y="335" text-anchor="end" font-size="11" fill="#6E6E73">Moins</text>
 <rect x="723" y="325" width="12" height="12" rx="2.5" fill="#E8E8ED"/>
 <rect x="738" y="325" width="12" height="12" rx="2.5" fill="#C7CFFF"/>
