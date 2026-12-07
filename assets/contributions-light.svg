@@ -387,7 +387,8 @@
 <rect x="801" y="271" width="12" height="12" rx="2.5" fill="#8A9BFF"><title>12 le 4 déc. 2026</title></rect>
 <rect x="801" y="286" width="12" height="12" rx="2.5" fill="#8A9BFF"><title>7 le 5 déc. 2026</title></rect>
 <rect x="816" y="196" width="12" height="12" rx="2.5" fill="#8A9BFF"><title>7 le 6 déc. 2026</title></rect>
-<text x="36" y="335" font-size="11" fill="#6E6E73">Mis à jour le 6 déc. 2026</text>
+<rect x="816" y="211" width="12" height="12" rx="2.5" fill="#E8E8ED"><title>0 le 7 déc. 2026</title></rect>
+<text x="36" y="335" font-size="11" fill="#6E6E73">Mis à jour le 7 déc. 2026</text>
 <text x="715" y="335" text-anchor="end" font-size="11" fill="#6E6E73">Moins</text>
 <rect x="723" y="325" width="12" height="12" rx="2.5" fill="#E8E8ED"/>
 <rect x="738" y="325" width="12" height="12" rx="2.5" fill="#C7CFFF"/>
