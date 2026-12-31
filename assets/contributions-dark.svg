@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="868" height="355" viewBox="0 0 868 355" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" role="img" aria-label="982 contributions sur les 12 derniers mois">
+<svg xmlns="http://www.w3.org/2000/svg" width="868" height="355" viewBox="0 0 868 355" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" role="img" aria-label="987 contributions sur les 12 derniers mois">
 <rect x="0.5" y="0.5" width="867" height="354" rx="14" fill="#0E0E0F" stroke="#26262A"/>
 <text x="36" y="54" font-size="13" font-weight="700" letter-spacing="1.6" fill="#6B80FF">CONTRIBUTIONS · 12 DERNIERS MOIS</text>
 <rect x="32" y="104" width="166" height="30" rx="4" fill="#16205C"/>
-<text x="36" y="132" font-size="88" font-weight="800" letter-spacing="-2" fill="#6B80FF">982</text>
+<text x="36" y="132" font-size="88" font-weight="800" letter-spacing="-2" fill="#6B80FF">987</text>
 <text x="210" y="130" font-size="24" font-weight="600" fill="#F5F5F5">contributions</text>
 <text x="502" y="102" text-anchor="middle" font-size="30" font-weight="800" fill="#F5F5F5">65 j</text>
 <text x="502" y="126" text-anchor="middle" font-size="12" fill="#8E8E93">Série actuelle</text>
@@ -333,7 +333,7 @@
 <rect x="696" y="196" width="12" height="12" rx="2.5" fill="#1C2EA8"><title>9 le 1 nov. 2026</title></rect>
 <rect x="696" y="211" width="12" height="12" rx="2.5" fill="#1C2EA8"><title>13 le 2 nov. 2026</title></rect>
 <rect x="696" y="226" width="12" height="12" rx="2.5" fill="#172058"><title>5 le 3 nov. 2026</title></rect>
-<rect x="696" y="241" width="12" height="12" rx="2.5" fill="#1C2EA8"><title>7 le 4 nov. 2026</title></rect>
+<rect x="696" y="241" width="12" height="12" rx="2.5" fill="#172058"><title>7 le 4 nov. 2026</title></rect>
 <rect x="696" y="256" width="12" height="12" rx="2.5" fill="#172058"><title>5 le 5 nov. 2026</title></rect>
 <rect x="696" y="271" width="12" height="12" rx="2.5" fill="#1C2EA8"><title>9 le 6 nov. 2026</title></rect>
 <rect x="696" y="286" width="12" height="12" rx="2.5" fill="#2440FF"><title>19 le 7 nov. 2026</title></rect>
@@ -345,17 +345,17 @@
 <rect x="711" y="271" width="12" height="12" rx="2.5" fill="#2440FF"><title>19 le 13 nov. 2026</title></rect>
 <rect x="711" y="286" width="12" height="12" rx="2.5" fill="#1C2EA8"><title>12 le 14 nov. 2026</title></rect>
 <rect x="726" y="196" width="12" height="12" rx="2.5" fill="#8A9BFF"><title>105 le 15 nov. 2026</title></rect>
-<rect x="726" y="211" width="12" height="12" rx="2.5" fill="#2440FF"><title>14 le 16 nov. 2026</title></rect>
+<rect x="726" y="211" width="12" height="12" rx="2.5" fill="#1C2EA8"><title>14 le 16 nov. 2026</title></rect>
 <rect x="726" y="226" width="12" height="12" rx="2.5" fill="#2440FF"><title>15 le 17 nov. 2026</title></rect>
 <rect x="726" y="241" width="12" height="12" rx="2.5" fill="#8A9BFF"><title>26 le 18 nov. 2026</title></rect>
-<rect x="726" y="256" width="12" height="12" rx="2.5" fill="#2440FF"><title>14 le 19 nov. 2026</title></rect>
+<rect x="726" y="256" width="12" height="12" rx="2.5" fill="#1C2EA8"><title>14 le 19 nov. 2026</title></rect>
 <rect x="726" y="271" width="12" height="12" rx="2.5" fill="#8A9BFF"><title>57 le 20 nov. 2026</title></rect>
 <rect x="726" y="286" width="12" height="12" rx="2.5" fill="#2440FF"><title>16 le 21 nov. 2026</title></rect>
 <rect x="741" y="196" width="12" height="12" rx="2.5" fill="#8A9BFF"><title>24 le 22 nov. 2026</title></rect>
-<rect x="741" y="211" width="12" height="12" rx="2.5" fill="#2440FF"><title>14 le 23 nov. 2026</title></rect>
+<rect x="741" y="211" width="12" height="12" rx="2.5" fill="#1C2EA8"><title>14 le 23 nov. 2026</title></rect>
 <rect x="741" y="226" width="12" height="12" rx="2.5" fill="#172058"><title>5 le 24 nov. 2026</title></rect>
 <rect x="741" y="241" width="12" height="12" rx="2.5" fill="#1C2EA8"><title>11 le 25 nov. 2026</title></rect>
-<rect x="741" y="256" width="12" height="12" rx="2.5" fill="#2440FF"><title>14 le 26 nov. 2026</title></rect>
+<rect x="741" y="256" width="12" height="12" rx="2.5" fill="#1C2EA8"><title>14 le 26 nov. 2026</title></rect>
 <rect x="741" y="271" width="12" height="12" rx="2.5" fill="#2440FF"><title>16 le 27 nov. 2026</title></rect>
 <rect x="741" y="286" width="12" height="12" rx="2.5" fill="#1C2EA8"><title>13 le 28 nov. 2026</title></rect>
 <rect x="756" y="196" width="12" height="12" rx="2.5" fill="#2440FF"><title>16 le 29 nov. 2026</title></rect>
@@ -366,11 +366,11 @@
 <rect x="756" y="271" width="12" height="12" rx="2.5" fill="#1C2EA8"><title>12 le 4 déc. 2026</title></rect>
 <rect x="756" y="286" width="12" height="12" rx="2.5" fill="#1C2EA8"><title>8 le 5 déc. 2026</title></rect>
 <text x="771" y="186" font-size="11" fill="#8E8E93">déc.</text>
-<rect x="771" y="196" width="12" height="12" rx="2.5" fill="#1C2EA8"><title>7 le 6 déc. 2026</title></rect>
+<rect x="771" y="196" width="12" height="12" rx="2.5" fill="#172058"><title>7 le 6 déc. 2026</title></rect>
 <rect x="771" y="211" width="12" height="12" rx="2.5" fill="#1C2EA8"><title>10 le 7 déc. 2026</title></rect>
-<rect x="771" y="226" width="12" height="12" rx="2.5" fill="#2440FF"><title>14 le 8 déc. 2026</title></rect>
+<rect x="771" y="226" width="12" height="12" rx="2.5" fill="#1C2EA8"><title>14 le 8 déc. 2026</title></rect>
 <rect x="771" y="241" width="12" height="12" rx="2.5" fill="#1C2EA8"><title>10 le 9 déc. 2026</title></rect>
-<rect x="771" y="256" width="12" height="12" rx="2.5" fill="#1C2EA8"><title>7 le 10 déc. 2026</title></rect>
+<rect x="771" y="256" width="12" height="12" rx="2.5" fill="#172058"><title>7 le 10 déc. 2026</title></rect>
 <rect x="771" y="271" width="12" height="12" rx="2.5" fill="#2440FF"><title>19 le 11 déc. 2026</title></rect>
 <rect x="771" y="286" width="12" height="12" rx="2.5" fill="#2440FF"><title>16 le 12 déc. 2026</title></rect>
 <rect x="786" y="196" width="12" height="12" rx="2.5" fill="#1C2EA8"><title>13 le 13 déc. 2026</title></rect>
@@ -379,19 +379,19 @@
 <rect x="786" y="241" width="12" height="12" rx="2.5" fill="#1C2EA8"><title>13 le 16 déc. 2026</title></rect>
 <rect x="786" y="256" width="12" height="12" rx="2.5" fill="#1C2EA8"><title>13 le 17 déc. 2026</title></rect>
 <rect x="786" y="271" width="12" height="12" rx="2.5" fill="#2440FF"><title>17 le 18 déc. 2026</title></rect>
-<rect x="786" y="286" width="12" height="12" rx="2.5" fill="#8A9BFF"><title>20 le 19 déc. 2026</title></rect>
+<rect x="786" y="286" width="12" height="12" rx="2.5" fill="#2440FF"><title>20 le 19 déc. 2026</title></rect>
 <rect x="801" y="196" width="12" height="12" rx="2.5" fill="#1C2EA8"><title>8 le 20 déc. 2026</title></rect>
 <rect x="801" y="211" width="12" height="12" rx="2.5" fill="#2440FF"><title>18 le 21 déc. 2026</title></rect>
-<rect x="801" y="226" width="12" height="12" rx="2.5" fill="#2440FF"><title>14 le 22 déc. 2026</title></rect>
-<rect x="801" y="241" width="12" height="12" rx="2.5" fill="#1C2EA8"><title>7 le 23 déc. 2026</title></rect>
+<rect x="801" y="226" width="12" height="12" rx="2.5" fill="#1C2EA8"><title>14 le 22 déc. 2026</title></rect>
+<rect x="801" y="241" width="12" height="12" rx="2.5" fill="#172058"><title>7 le 23 déc. 2026</title></rect>
 <rect x="801" y="256" width="12" height="12" rx="2.5" fill="#1C2EA8"><title>10 le 24 déc. 2026</title></rect>
 <rect x="801" y="271" width="12" height="12" rx="2.5" fill="#172058"><title>6 le 25 déc. 2026</title></rect>
 <rect x="801" y="286" width="12" height="12" rx="2.5" fill="#1C2EA8"><title>13 le 26 déc. 2026</title></rect>
 <rect x="816" y="196" width="12" height="12" rx="2.5" fill="#2440FF"><title>19 le 27 déc. 2026</title></rect>
 <rect x="816" y="211" width="12" height="12" rx="2.5" fill="#2440FF"><title>18 le 28 déc. 2026</title></rect>
-<rect x="816" y="226" width="12" height="12" rx="2.5" fill="#2440FF"><title>14 le 29 déc. 2026</title></rect>
+<rect x="816" y="226" width="12" height="12" rx="2.5" fill="#1C2EA8"><title>14 le 29 déc. 2026</title></rect>
 <rect x="816" y="241" width="12" height="12" rx="2.5" fill="#2440FF"><title>19 le 30 déc. 2026</title></rect>
-<rect x="816" y="256" width="12" height="12" rx="2.5" fill="#8A9BFF"><title>24 le 31 déc. 2026</title></rect>
+<rect x="816" y="256" width="12" height="12" rx="2.5" fill="#8A9BFF"><title>29 le 31 déc. 2026</title></rect>
 <text x="36" y="335" font-size="11" fill="#8E8E93">Mis à jour le 31 déc. 2026</text>
 <text x="715" y="335" text-anchor="end" font-size="11" fill="#8E8E93">Moins</text>
 <rect x="723" y="325" width="12" height="12" rx="2.5" fill="#1B1B1D"/>
